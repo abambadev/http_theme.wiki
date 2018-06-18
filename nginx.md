@@ -35,15 +35,16 @@ alors qu’Apache n’est limité qu’à seulement 256 connexions simultanées.
 
 ###  3-Installation et Configuration
 
+<b>>>Installation sous Windows</b><br/>
 Téléchargeons Nginx et plaçons le dans un dossier de notre choix (D:\Nginx par exemple)
 Afin de spécifier le "DocumentRoot" voulu (répertoire racine des fichiers Web),
 Il faut modifier le fichier nginx/conf/nginx.conf afin que la section server (listen 80) possède l'emplacement
 voulu. <br/>
-location / {<br/>
+<b>location / {<br/>
 root D:\gitlocal\web; # <-- ligne modifiée<br/>
 index index.html index.htm;<br/>
-}<br/>
- <b>Configuration sous Windows</b><br/>
+}</b><br/>
+ <b>>>Configuration sous Windows</b><br/>
 Il faut tout d’abord télécharger et installer PHP.
 Ensuite, rééditer le fichier nginx.conf et modifier les lignes en commentaires qui sont en rapport avec PHP
 FastCGI.<br/>
